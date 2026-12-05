@@ -1,0 +1,14 @@
+com/academic/erp/dto/LoginRequest.class
+com/academic/erp/controller/EmployeeController.class
+com/academic/erp/repository/EmployeeRepository.class
+com/academic/erp/controller/AuthController.class
+com/academic/erp/security/SecurityConfig.class
+com/academic/erp/entity/SalaryPayment.class
+com/academic/erp/service/CurrentEmployeeService.class
+com/academic/erp/security/JwtService.class
+com/academic/erp/repository/SalaryPaymentRepository.class
+com/academic/erp/config/DemoData.class
+com/academic/erp/AcademicErpApplication.class
+com/academic/erp/security/JwtAuthFilter.class
+com/academic/erp/controller/SalaryController.class
+com/academic/erp/entity/Employee.class

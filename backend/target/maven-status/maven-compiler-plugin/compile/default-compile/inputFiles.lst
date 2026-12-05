@@ -1,0 +1,14 @@
+/Users/rishabhmaurya/Desktop/academic-erp-project-4-3/backend/src/main/java/com/academic/erp/AcademicErpApplication.java
+/Users/rishabhmaurya/Desktop/academic-erp-project-4-3/backend/src/main/java/com/academic/erp/config/DemoData.java
+/Users/rishabhmaurya/Desktop/academic-erp-project-4-3/backend/src/main/java/com/academic/erp/controller/AuthController.java
+/Users/rishabhmaurya/Desktop/academic-erp-project-4-3/backend/src/main/java/com/academic/erp/controller/EmployeeController.java
+/Users/rishabhmaurya/Desktop/academic-erp-project-4-3/backend/src/main/java/com/academic/erp/controller/SalaryController.java
+/Users/rishabhmaurya/Desktop/academic-erp-project-4-3/backend/src/main/java/com/academic/erp/dto/LoginRequest.java
+/Users/rishabhmaurya/Desktop/academic-erp-project-4-3/backend/src/main/java/com/academic/erp/entity/Employee.java
+/Users/rishabhmaurya/Desktop/academic-erp-project-4-3/backend/src/main/java/com/academic/erp/entity/SalaryPayment.java
+/Users/rishabhmaurya/Desktop/academic-erp-project-4-3/backend/src/main/java/com/academic/erp/repository/EmployeeRepository.java
+/Users/rishabhmaurya/Desktop/academic-erp-project-4-3/backend/src/main/java/com/academic/erp/repository/SalaryPaymentRepository.java
+/Users/rishabhmaurya/Desktop/academic-erp-project-4-3/backend/src/main/java/com/academic/erp/security/JwtAuthFilter.java
+/Users/rishabhmaurya/Desktop/academic-erp-project-4-3/backend/src/main/java/com/academic/erp/security/JwtService.java
+/Users/rishabhmaurya/Desktop/academic-erp-project-4-3/backend/src/main/java/com/academic/erp/security/SecurityConfig.java
+/Users/rishabhmaurya/Desktop/academic-erp-project-4-3/backend/src/main/java/com/academic/erp/service/CurrentEmployeeService.java
